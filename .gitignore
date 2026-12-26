@@ -1,0 +1,11 @@
+# Downloaded files and generated run files
+downloads/
+links.txt
+download-status.md
+download.log
+*.part
+*.tmp
+
+# OS clutter
+.DS_Store
+Thumbs.db

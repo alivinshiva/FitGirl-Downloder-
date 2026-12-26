@@ -1,0 +1,16 @@
+# ---------------------------------------------------------------------------
+# downloader - links file
+# ---------------------------------------------------------------------------
+# Paste ONE download link per line (must start with http:// or https://).
+# Lines starting with # are ignored. Blank lines are ignored.
+#
+# Optional: choose a custom output filename with " | " after the URL:
+#   https://example.com/get?id=1234 | my-video.mp4
+#
+# Examples (replace with your own real links):
+# https://example.com/files/ubuntu.iso
+# https://example.com/files/archive.zip | backup.zip
+#
+# Links must point directly to the file (opening the link in a browser starts
+# the download). Login pages, Cloudflare "verify you are human" pages and
+# streaming playlist pages are not supported.
